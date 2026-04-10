@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;family=Inter:wght@300;400;500;600;700&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-container-high": "#e8e8e8",
+                        "on-error": "#ffffff",
+                        "inverse-on-surface": "#f1f1f1",
+                        "secondary-fixed": "#c6c6c6",
+                        "on-primary-container": "#ffffff",
+                        "on-secondary-fixed-variant": "#3b3b3b",
+                        "surface-dim": "#dadada",
+                        "surface-variant": "#e2e2e2",
+                        "on-tertiary-fixed-variant": "#e2e2e2",
+                        "tertiary-fixed-dim": "#474747",
+                        "secondary": "#5e5e5e",
+                        "on-primary-fixed": "#ffffff",
+                        "primary-fixed-dim": "#004e60",
+                        "outline": "#777777",
+                        "primary-container": "#004152",
+                        "primary": "#000000",
+                        "on-primary": "#b7eaff",
+                        "surface": "#f9f9f9",
+                        "surface-container-low": "#f3f3f3",
+                        "background": "#f9f9f9",
+                        "surface-container-highest": "#e2e2e2",
+                        "on-tertiary-fixed": "#ffffff",
+                        "error": "#ba1a1a",
+                        "on-secondary": "#ffffff",
+                        "surface-container": "#eeeeee",
+                        "on-secondary-fixed": "#1b1b1b",
+                        "inverse-primary": "#4cd6ff",
+                        "on-surface": "#1b1b1b",
+                        "primary-fixed": "#00677f",
+                        "on-primary-fixed-variant": "#b7eaff",
+                        "surface-container-lowest": "#ffffff",
+                        "on-tertiary": "#e2e2e2",
+                        "tertiary-fixed": "#5e5e5e",
+                        "tertiary": "#3b3b3b",
+                        "on-error-container": "#410002",
+                        "surface-bright": "#f9f9f9",
+                        "on-surface-variant": "#474747",
+                        "on-tertiary-container": "#ffffff",
+                        "outline-variant": "#c6c6c6",
+                        "secondary-fixed-dim": "#ababab",
+                        "secondary-container": "#d4d4d4",
+                        "on-background": "#1b1b1b",
+                        "error-container": "#ffdad6",
+                        "surface-tint": "#00677f",
+                        "tertiary-container": "#747474",
+                        "on-secondary-container": "#1b1b1b",
+                        "inverse-surface": "#303030"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0px",
+                        "lg": "0px",
+                        "xl": "0px",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Space Grotesk"],
+                        "body": ["Inter"],
+                        "label": ["Space Grotesk"]
+                    }
+                },
+            }
+        }
+    </script>
+    <style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            vertical-align: middle;
+        }
+
+        body {
+            background-color: #f9f9f9;
+            color: #1b1b1b;
+            font-family: 'Inter', sans-serif;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        .tonal-shift-bottom {
+            background-color: #f9f9f9;
+            transition: background-color 0.3s ease;
+        }
+    </style>
+    <style>
+        body {
+            min-height: max(884px, 100dvh);
+        }
+    </style>
+</head>
+
+<body class="bg-surface text-on-surface">
+    <!-- TopAppBar Component -->
+    <header
+        class="bg-[#f9f9f9] dark:bg-zinc-950 text-black dark:text-white font-['Space_Grotesk'] tracking-tight rounded-none w-full sticky top-0 z-50">
+        <nav class="max-w-screen-xl mx-auto px-6 py-8 flex justify-between items-center">
+            <div class="flex items-center gap-3 cursor-pointer active:opacity-70">
+                <span class="material-symbols-outlined text-2xl" data-icon="terminal">terminal</span>
+                <span class="text-xl font-bold tracking-tighter text-black dark:text-white">DEVELOPER_MONOGRAPH</span>
+            </div>
+            <div class="hidden md:flex gap-8 items-center">
+                <a class="text-zinc-500 dark:text-zinc-400 font-medium hover:text-black dark:hover:text-white transition-colors duration-200 cursor-pointer active:opacity-70"
+                    href="#work">WORK</a>
+                <a class="text-zinc-500 dark:text-zinc-400 font-medium hover:text-black dark:hover:text-white transition-colors duration-200 cursor-pointer active:opacity-70"
+                    href="#about">ABOUT</a>
+                <a class="text-black dark:text-white font-bold underline underline-offset-8 decoration-2 cursor-pointer active:opacity-70"
+                    href="mailto:hello@binary.editorial">Contact</a>
+            </div>
+            <!-- Mobile Toggle Placeholder (Hidden in Web Context per instructions) -->
+            <div class="md:hidden">
+                <span class="material-symbols-outlined" data-icon="menu">menu</span>
+            </div>
+        </nav>
+    </header>
+    <main class="max-w-screen-xl mx-auto px-6">
+        <!-- Hero Section -->
+        <section class="pt-32 pb-64">
+            <div class="grid grid-cols-12 gap-4">
+                <div class="col-span-12 md:col-span-10">
+                    <h1
+                        class="font-headline text-[3.5rem] md:text-[6rem] leading-[1.1] font-bold tracking-tighter text-primary mb-12">
+                        Crafting robust software <span class="text-surface-tint">&amp;</span> elegant user experiences.
+                    </h1>
+                    <div class="max-w-xl md:ml-[16.66%]">
+                        <p class="font-body text-body-lg text-on-surface-variant leading-relaxed text-xl">
+                            Focused on the intersection of technical rigor and minimalist aesthetics. Building
+                            high-performance systems with a poetic approach to code.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Work Section (Asymmetric Editorial Layout) -->
+        <section class="py-32 bg-surface-container-low -mx-6 px-6" id="work">
+            <div class="max-w-screen-xl mx-auto">
+                <div class="flex flex-col md:flex-row justify-between items-baseline mb-24">
+                    <h2 class="font-headline text-[3rem] font-bold tracking-tighter uppercase">Selected Work</h2>
+                    <span class="font-label text-sm tracking-[0.2em] text-zinc-500">2021 — 2024</span>
+                </div>
+                <div class="space-y-32">
+                    <!-- Project 1 -->
+                    <div class="grid grid-cols-12 gap-8 group">
+                        <div class="col-span-12 md:col-span-4">
+                            <span class="font-label text-xs tracking-widest text-surface-tint mb-4 block">01 /
+                                ARCHITECTURE</span>
+                            <h3 class="font-headline text-3xl font-bold mb-4">E-commerce Engine</h3>
+                        </div>
+                        <div class="col-span-12 md:col-span-6 md:col-start-6">
+                            <p class="font-body text-lg text-on-surface mb-8 leading-relaxed">
+                                A headless commerce solution built for scale. Orchestrating complex microservices with
+                                zero-latency synchronization. Focus on high-throughput transactional integrity.
+                            </p>
+                            <a class="inline-flex items-center gap-2 font-label text-sm font-bold border-b-2 border-primary pb-1 hover:border-surface-tint transition-all duration-300"
+                                href="#">
+                                VIEW CASE STUDY
+                                <span class="material-symbols-outlined text-sm"
+                                    data-icon="arrow_outward">arrow_outward</span>
+                            </a>
+                        </div>
+                    </div>
+                    <!-- Project 2 -->
+                    <div class="grid grid-cols-12 gap-8 group">
+                        <div class="col-span-12 md:col-span-4">
+                            <span class="font-label text-xs tracking-widest text-surface-tint mb-4 block">02 /
+                                INFRASTRUCTURE</span>
+                            <h3 class="font-headline text-3xl font-bold mb-4">Automated QA Framework</h3>
+                        </div>
+                        <div class="col-span-12 md:col-span-6 md:col-start-6">
+                            <p class="font-body text-lg text-on-surface mb-8 leading-relaxed">
+                                A custom-built testing suite designed to eliminate regression errors in distributed
+                                systems. Integrating CI/CD pipelines with real-time telemetry and reporting.
+                            </p>
+                            <a class="inline-flex items-center gap-2 font-label text-sm font-bold border-b-2 border-primary pb-1 hover:border-surface-tint transition-all duration-300"
+                                href="#">
+                                EXPLORE REPOSITORY
+                                <span class="material-symbols-outlined text-sm"
+                                    data-icon="arrow_outward">arrow_outward</span>
+                            </a>
+                        </div>
+                    </div>
+                    <!-- Project 3 -->
+                    <div class="grid grid-cols-12 gap-8 group">
+                        <div class="col-span-12 md:col-span-4">
+                            <span class="font-label text-xs tracking-widest text-surface-tint mb-4 block">03 /
+                                INTERFACE</span>
+                            <h3 class="font-headline text-3xl font-bold mb-4">Neural Analytics Dashboard</h3>
+                        </div>
+                        <div class="col-span-12 md:col-span-6 md:col-start-6">
+                            <p class="font-body text-lg text-on-surface mb-8 leading-relaxed">
+                                Translating complex data streams into intuitive visual narratives. A minimalist approach
+                                to high-density information architecture. Built with React and low-level canvas
+                                rendering.
+                            </p>
+                            <a class="inline-flex items-center gap-2 font-label text-sm font-bold border-b-2 border-primary pb-1 hover:border-surface-tint transition-all duration-300"
+                                href="#">
+                                VIEW LIVE PROJECT
+                                <span class="material-symbols-outlined text-sm"
+                                    data-icon="arrow_outward">arrow_outward</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- About Section -->
+        <section class="py-64" id="about">
+            <div class="grid grid-cols-12 gap-8">
+                <div class="col-span-12 md:col-span-4">
+                    <h2 class="font-headline text-4xl font-bold tracking-tighter uppercase mb-8">Professional Monograph
+                    </h2>
+                    <div class="bg-primary p-6 inline-block">
+                        <span class="font-label text-on-primary text-sm tracking-widest">STATUS: AVAILABLE FOR
+                            COLLABORATION</span>
+                    </div>
+                </div>
+                <div class="col-span-12 md:col-span-7 md:col-start-6">
+                    <div class="space-y-8">
+                        <p class="font-body text-xl leading-relaxed text-on-surface">
+                            I am a software engineer dedicated to the craft of digital creation. My philosophy centers
+                            on the removal of the unnecessary—stripping away layers until only the essential logic and
+                            form remain.
+                        </p>
+                        <p class="font-body text-xl leading-relaxed text-on-surface">
+                            With over eight years of experience navigating the complexities of full-stack development, I
+                            treat code as a medium for solving human problems with machine precision. My work is defined
+                            by performance, scalability, and a relentless pursuit of clarity.
+                        </p>
+                        <div class="pt-8 grid grid-cols-2 gap-8">
+                            <div>
+                                <h4 class="font-label text-xs font-bold tracking-widest uppercase mb-4 text-zinc-400">
+                                    Core Stack</h4>
+                                <ul class="font-label text-sm space-y-2">
+                                    <li>TYPESCRIPT / NODE.JS</li>
+                                    <li>RUST / WEBASSEMBLY</li>
+                                    <li>REACT / NEXT.JS</li>
+                                    <li>POSTGRESQL / REDIS</li>
+                                </ul>
+                            </div>
+                            <div>
+                                <h4 class="font-label text-xs font-bold tracking-widest uppercase mb-4 text-zinc-400">
+                                    Philosophy</h4>
+                                <ul class="font-label text-sm space-y-2">
+                                    <li>SYSTEMIC MINIMALISM</li>
+                                    <li>ATOMIC COMPOSITION</li>
+                                    <li>TYPE-DRIVEN DESIGN</li>
+                                    <li>RADICAL TRANSPARENCY</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Terminal Component for Contact -->
+        <section class="pb-32">
+            <div class="bg-primary text-on-primary p-12 md:p-24 relative overflow-hidden">
+                <div class="relative z-10">
+                    <span
+                        class="font-label text-xs tracking-[0.3em] mb-6 block opacity-70">TERMINAL_ESTABLISH_CONNECTION</span>
+                    <h2 class="font-headline text-4xl md:text-6xl font-bold tracking-tighter mb-12">Let's build the
+                        future of the web.</h2>
+                    <div class="flex flex-col md:flex-row gap-12">
+                        <a class="group flex items-center gap-4" href="mailto:hello@binary.editorial">
+                            <span
+                                class="font-headline text-2xl font-bold group-hover:text-surface-tint transition-colors">EMAIL</span>
+                            <span
+                                class="material-symbols-outlined text-3xl group-hover:translate-x-2 transition-transform"
+                                data-icon="east">east</span>
+                        </a>
+                        <a class="group flex items-center gap-4" href="#">
+                            <span
+                                class="font-headline text-2xl font-bold group-hover:text-surface-tint transition-colors">GITHUB</span>
+                            <span
+                                class="material-symbols-outlined text-3xl group-hover:translate-x-2 transition-transform"
+                                data-icon="east">east</span>
+                        </a>
+                        <a class="group flex items-center gap-4" href="#">
+                            <span
+                                class="font-headline text-2xl font-bold group-hover:text-surface-tint transition-colors">LINKEDIN</span>
+                            <span
+                                class="material-symbols-outlined text-3xl group-hover:translate-x-2 transition-transform"
+                                data-icon="east">east</span>
+                        </a>
+                    </div>
+                </div>
+                <!-- Abstract visual element (no image) -->
+                <div
+                    class="absolute top-0 right-0 w-1/3 h-full bg-surface-tint opacity-5 transform skew-x-12 translate-x-24">
+                </div>
+            </div>
+        </section>
+    </main>
+    <!-- Footer Component -->
+    <footer
+        class="bg-[#f3f3f3] dark:bg-zinc-900 text-black dark:text-white font-['Space_Grotesk'] text-[0.75rem] uppercase tracking-[0.1em] rounded-none w-full mt-32">
+        <div
+            class="w-full px-6 py-16 flex flex-col md:flex-row justify-between items-start gap-8 max-w-screen-xl mx-auto">
+            <div class="flex flex-col gap-2">
+                <span class="font-bold text-zinc-500">©2024 BINARY_EDITORIAL_STORM</span>
+                <span class="text-zinc-400">CURATED WITH PRECISION</span>
+            </div>
+            <div class="flex gap-12">
+                <a class="text-zinc-500 dark:text-zinc-400 transition-all duration-300 hover:underline decoration-zinc-400 underline-offset-4"
+                    href="#">GITHUB</a>
+                <a class="text-zinc-500 dark:text-zinc-400 transition-all duration-300 hover:underline decoration-zinc-400 underline-offset-4"
+                    href="#">LINKEDIN</a>
+                <a class="text-zinc-500 dark:text-zinc-400 transition-all duration-300 hover:underline decoration-zinc-400 underline-offset-4"
+                    href="mailto:hello@binary.editorial">EMAIL</a>
+            </div>
+            <div class="text-zinc-400 font-medium">
+                V.4.0.2 / STABLE_RELEASE
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>
