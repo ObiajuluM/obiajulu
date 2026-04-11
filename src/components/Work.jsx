@@ -65,10 +65,14 @@ function ProjectCard({
       <div className="col-span-12 md:col-span-6 md:col-start-6">
         <p className="font-body text-lg text-on-surface mb-8 leading-relaxed">
           {description}
-          {number === "01" ? <br />
-    <span className="text-green-500">
-      Funded by Ripple & Algorand Foundation
-    </span>  : ""}
+  {number === "01" ? (
+    <>
+      <br />
+      <span className="text-green-500">
+        Funded by Ripple & Algorand Foundation
+      </span>
+    </>
+  ) : ""}
         </p>
         <a
           className="inline-flex items-center gap-2 font-label text-sm font-bold border-b-2 border-primary pb-1 hover:border-surface-tint transition-all duration-300"
