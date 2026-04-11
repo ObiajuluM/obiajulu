@@ -5,7 +5,7 @@ const projects = [
     title: "Your gateway to a decentralized world",
     titleColor: "text-green-500",
     description:
-      "Myrkle allows you to access the primary features of any blockchain from a single, unified interface. Built with React and a Python-Django Backend, Myrkle abstracts away the complexities of blockchain interactions and allows you to do things like issue ious, tokens, checks, escrows, and more. /n Funded by Ripple & Algorand Foundation",
+      "Myrkle allows you to access the primary features of any blockchain from a single, unified interface. Built with React and a Python-Django Backend, Myrkle abstracts away the complexities of blockchain interactions and allows you to do things like issue ious, tokens, checks, escrows, and more. /n <span text-green-500> Funded by Ripple & Algorand Foundation </span> ",
     linkText: "VIEW LIVE PROJECT",
     url: "https://myrkle.app",
   },
@@ -15,7 +15,7 @@ const projects = [
     title: "Get rewarded for walking",
     titleColor: "text-blue-500",
     description:
-      "A lifestyle app that turns your daily stpes into a rewarding experience. Walk It tracks your steps, converts them into a unique digital currency, and allows you to redeem exclusive rewards from top-tier brands. Built with Flutter and a Python backend.",
+      "A lifestyle app that turns your daily steps into a rewarding experience. Walk It tracks your steps, converts them into a unique digital currency, and allows you to redeem exclusive rewards from top-tier brands. Built with Flutter and a Python backend.",
     linkText: "EXPLORE REPOSITORY",
     url: "https://github.com/ObiajuluM/trekkn",
   },
