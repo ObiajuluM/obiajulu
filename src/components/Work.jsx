@@ -5,7 +5,7 @@ const projects = [
     title: "Your gateway to a decentralized world",
     titleColor: "text-green-500",
     description:
-      "Myrkle is a platform that allows you to access the primary features of any blockchain from a single, unified interface. Built with React and a Python-Django Backend, Myrkle abstracts away the complexities of blockchain interactions and allows you do things like issue ious, tokens, checks, escrows and more.",
+      "Myrkle allows you to access the primary features of any blockchain from a single, unified interface. Built with React and a Python-Django Backend, Myrkle abstracts away the complexities of blockchain interactions and allows you to do things like issue ious, tokens, checks, escrows, and more. /n Funded by Ripple & Algorand Foundation",
     linkText: "VIEW LIVE PROJECT",
     url: "https://myrkle.app",
   },
