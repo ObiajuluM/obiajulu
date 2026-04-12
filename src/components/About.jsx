@@ -27,7 +27,7 @@ export default function About() {
           </h2>
           <div className="bg-green-500 p-6 inline-block shadow-[0_0_20px_rgba(34,197,94,0.6)]">
             <span className="font-label text-white text-sm tracking-widest">
-              STATUS: AVAILABLE FOR WORK
+              STATUS: AVAILABLE
             </span>
           </div>
         </div>
