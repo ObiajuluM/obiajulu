@@ -39,6 +39,36 @@ const projects = [
     linkText: "VISIT WEBSITE",
     url: "https://ferrous.app",
   },
+  {
+    number: "05",
+    category: "LEARN GENLAYER",
+    titleColor: "text-orange-500",
+    title: "Build intelligent smart contracts in Python",
+    description:
+      "A hands-on video series covering how to build and develop intelligent smart contracts in Python on GenLayer — a next-generation blockchain platform that brings AI natively on-chain.",
+    linkText: "WATCH PLAYLIST",
+    url: "https://www.youtube.com/playlist?list=PLD2RkjdP6rNaMpM8te23dIJLhvHMzwnmJ",
+  },
+  {
+    number: "06",
+    category: "LEARN THE XRP LEDGER",
+    titleColor: "text-blue-400",
+    title: "The cutting-edge blockchain transforming payments",
+    description:
+      "A comprehensive series exploring the XRP Ledger — its lightning-fast speed, low fees, and scalability that are revolutionizing the world of digital finance and global payments.",
+    linkText: "WATCH PLAYLIST",
+    url: "https://www.youtube.com/playlist?list=PLD2RkjdP6rNaISFuvRRNSA3Qf2N9K0tlk",
+  },
+  {
+    number: "07",
+    category: "QUANTUM DICE",
+    titleColor: "text-teal-400",
+    title: "Simulating randomness at the quantum level",
+    description:
+      "A program that simulates a quantum dice on Microsoft's Azure Quantum cloud. Built with Python and Q#, it leverages quantum superposition to generate true randomness — far beyond what classical computers can achieve.",
+    linkText: "EXPLORE REPOSITORY",
+    url: "https://github.com/ObiajuluM/Quantum-dice",
+  },
 ];
 
 function ProjectCard({
@@ -65,14 +95,14 @@ function ProjectCard({
       <div className="col-span-12 md:col-span-6 md:col-start-6">
         <p className="font-body text-lg text-on-surface mb-8 leading-relaxed">
           {description}
-            {number === "01" && (
-    <>
-      <br />
-      <span className="text-green-500">
-        Funded by Ripple & Algorand Foundation
-      </span>
-    </>
-  )}
+          {number === "01" && (
+            <>
+              <br />
+              <span className="text-green-500">
+                Funded by Ripple & Algorand Foundation
+              </span>
+            </>
+          )}
         </p>
         <a
           className="inline-flex items-center gap-2 font-label text-sm font-bold border-b-2 border-primary pb-1 hover:border-surface-tint transition-all duration-300"
